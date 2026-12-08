@@ -1,10 +1,10 @@
 
 service-family/  
-├── src/  
-    ├── main/java/com/kvales/family/
-    |      ├── adapter/
-    |      ├── application/
-    |      ├── domain/  
-    |      └── ApplicationFamily.java
-    |
-    └── test
+     └── src/  
+          ├── main/java/com/kvales/family/
+          |      ├── adapter/
+          |      ├── application/
+          |      ├── domain/  
+          |      └── ApplicationFamily.java
+          |
+          └── test
