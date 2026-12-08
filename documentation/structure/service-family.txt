@@ -1,7 +1,7 @@
 
 service-family/  
 ├── src/  
-    ├── java/com/kvales/family/
+    ├── main/java/com/kvales/family/
          ├── adapter/
          ├── application/
          ├── domain/  
