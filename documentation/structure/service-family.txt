@@ -1,4 +1,4 @@
-```text
+
 service-family/  
 ├── src/  
     ├── java/com/kvales/family/
@@ -6,4 +6,4 @@ service-family/
          ├── application/
          ├── domain/  
          └── ApplicationFamily.java
-```
+
