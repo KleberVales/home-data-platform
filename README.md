@@ -164,7 +164,7 @@ docker compose up family-db
 🏆 **OCI 2025 – DevOps Professional | Generative AI Professional**  
 🏆 **OCI Architect Associate**  
 🏆 **OCA – Java SE 7 Programmer | MTA – Software Development Fundamentals**  
-🏆 **OCI AI Foundations Associate | Agentic AI Certified Fundations Associate**  
+🏆 **OCI AI Foundations Associate | Agentic AI Certified Foundations Associate**  
 🏆 **Scrum Fundamentals Certified (SFC™)**  
 
 
