@@ -25,7 +25,7 @@ jobs:
 
       - name: Setup Java and Gradle
         id: setup
-        uses: ./.github/actions/setup-java-gradle
+        uses: ./.github/workflows/actions/setup-java-gradle
         with:
           java-version: '21'
           java-distribution: microsoft
