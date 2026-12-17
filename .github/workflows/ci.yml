@@ -20,14 +20,18 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout repository
+        uses: actions/checkout@v4
 
-      - uses: actions/setup-java@v4
+      - name: Setup Java and Gradle
+        id: setup
+        uses: ./.github/actions/setup-java-gradle
         with:
-          distribution: microsoft
           java-version: '21'
+          java-distribution: microsoft
 
-      - uses: gradle/actions/setup-gradle@v4
+      - name: Display Java version
+        run: echo "${{ steps.setup.outputs.java-version }}"
 
       - name: Build and Test
         run: ./gradlew clean build
