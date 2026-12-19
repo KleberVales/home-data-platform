@@ -16,3 +16,5 @@ Imagine that an IoT sensor sends a temperature of 26.5 °C.
 
 <img width="558" height="468" alt="Screenshot from 2026-12-19 10-06-44" src="https://github.com/user-attachments/assets/bffaadc2-61a3-4bc4-a165-3c87a1c5b2b9" />
 
+The important point: TemperatureService knows the TemperatureRepositoryPort interface, but it has no knowledge of PostgreSQL, Hibernate, or Spring Data JPA.
+
