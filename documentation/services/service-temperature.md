@@ -9,3 +9,7 @@ We will have three main parts:
 1. Domain: business rules and entities.
 2. Application: use cases and ports (interfaces).
 3. Adapters: input and output implementations.
+
+# Package structure
+
+My suggestion for service-temperature:
