@@ -10,6 +10,6 @@ We will have three main parts:
 2. Application: use cases and ports (interfaces).
 3. Adapters: input and output implementations.
 
-# Package structure
+# Communication flow
 
-My suggestion for service-temperature:
+Imagine that an IoT sensor sends a temperature of 26.5 °C.
