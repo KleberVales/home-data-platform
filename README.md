@@ -19,15 +19,15 @@ The first service, **`service-family`**, manages family-related data and is full
 
 ```text
 
-┌──────────────┐     REST           ┌──────────────────┐ JDBC ┌──────────────────┐
+┌──────────────┐     REST           ┌──────────────────┐ JDBC                ┌──────────────────┐
 │ Frontend     │ ─────────────────▶ │ service-family   │ ─────────────────▶
 │ family-db    │                    │ Spring Boot      │                 
 │ (frontend/)  │                    │ :8081            │
-│PostgreSQL 16 │
-└──────────────┘
-│ :5435 (host) │
-└──────────────────┘ └──────────────────┘
-└────────── Docker network: home-data-platform ──────────┘
+│PostgreSQL 16 │                    │ :5435 (host)     │
+└──────────────┘                    └──────────────────┘                     └──────────────────┘
+                                    
+                                                          
+                   └────────── Docker network: home-data-platform ──────────┘
 
 ```
 
