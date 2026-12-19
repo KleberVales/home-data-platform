@@ -1,3 +1,10 @@
 service-temperature/
-        └── src/  
+        └── src/ 
+             ├── main/java/com/kvales/temperature/
+             |      ├── adapter/
+             |      ├── application/
+             |      ├── domain/  
+             |      └── ApplicationTemperature.java
+             |
+             └── test
             
