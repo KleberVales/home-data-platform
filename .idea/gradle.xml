@@ -9,6 +9,7 @@
           <set>
             <option value="$PROJECT_DIR$" />
             <option value="$PROJECT_DIR$/service-family" />
+            <option value="$PROJECT_DIR$/service-temperature" />
           </set>
         </option>
       </GradleProjectSettings>
