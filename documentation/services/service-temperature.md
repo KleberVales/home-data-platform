@@ -14,5 +14,5 @@ We will have three main parts:
 
 Imagine that an IoT sensor sends a temperature of 26.5 °C.
 
-<img width="958" height="868" alt="Screenshot from 2026-12-19 10-06-44" src="https://github.com/user-attachments/assets/bffaadc2-61a3-4bc4-a165-3c87a1c5b2b9" />
+<img width="558" height="468" alt="Screenshot from 2026-12-19 10-06-44" src="https://github.com/user-attachments/assets/bffaadc2-61a3-4bc4-a165-3c87a1c5b2b9" />
 
