@@ -3,3 +3,9 @@
 The core idea of ​​hexagonal architecture is that the domain and business rules should not depend on frameworks, databases, or external communication mechanisms.
 
 <img width="808" height="502" alt="Screenshot from 2026-12-19 09-58-18" src="https://github.com/user-attachments/assets/65ea1140-e92f-4a49-b578-67563e7f6d57" />
+
+We will have three main parts:
+
+1. Domain: business rules and entities.
+2. Application: use cases and ports (interfaces).
+3. Adapters: input and output implementations.
