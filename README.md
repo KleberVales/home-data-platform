@@ -156,4 +156,4 @@ docker compose up family-db
 
 `DevOps` | `Cloud` | `Generative AI` | `Software Architecture` | `Agile Methodologies`
 
-🎓 **Bachelor's Degree in Computer
+🎓 **Bachelor's Degree in Comput
