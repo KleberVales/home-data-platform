@@ -157,4 +157,4 @@ docker compose up family-db
 `DevOps` | `Cloud` | `Generative AI` | `Software Architecture` | `Agile Methodologies`
 
 🎓 **Bachelor's Degree in Computer Science**  
-🎓 **MBA in Web Software Developm
+🎓 **MBA in Web Software Devel
