@@ -161,4 +161,4 @@ docker compose up family-db
 
 **CERTIFICATIONS**
 
-🏆 **OCI 2025 – DevOps Professional | Gen
+🏆 **OCI 2025 – DevOps Professional
