@@ -147,11 +147,4 @@ docker compose up family-db
 
 ---
 
-### Kleber Vales
-
-📧 Email: klebervales.dev@gmail.com  
-🔗 LinkedIn: [linkedin.com/in/kleber-vales](https://www.linkedin.com/in/kleber-vales)
-
-**Java & Spring Software Engineer**
-
-`DevOps` | `Cloud` | `Generative AI` | `Software Architecture` | `Agile Methodologies`
+© 2023 <a href="https://github.com/KleberVales">Kleber Vales</a> • Email: klebervales.dev@gmail.com • LinkedIn: [linkedin.com/in/kleber-vales](https://www.linkedin.com/in/kleber-vales)
